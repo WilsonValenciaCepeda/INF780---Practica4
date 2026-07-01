@@ -1,0 +1,6 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1782863514089,30,GET /movies,200,OK,Smoke Test - 1 Usuario 1-1,text,true,,26030,157,1,1,http://localhost:3000/movies,26,0,19
+1782863514122,2,GET /movies,200,OK,Smoke Test - 1 Usuario 1-1,text,true,,26030,157,1,1,http://localhost:3000/movies,2,0,0
+1782863514125,2,GET /movies,200,OK,Smoke Test - 1 Usuario 1-1,text,true,,26030,157,1,1,http://localhost:3000/movies,2,0,0
+1782863514127,2,GET /movies,200,OK,Smoke Test - 1 Usuario 1-1,text,true,,26030,157,1,1,http://localhost:3000/movies,2,0,0
+1782863514129,2,GET /movies,200,OK,Smoke Test - 1 Usuario 1-1,text,true,,26030,157,1,1,http://localhost:3000/movies,2,0,0

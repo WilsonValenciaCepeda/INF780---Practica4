@@ -1,0 +1,34 @@
+{
+  "GET /movies" : {
+    "transaction" : "GET /movies",
+    "sampleCount" : 5,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 7.6,
+    "medianResTime" : 2.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 30.0,
+    "pct1ResTime" : 30.0,
+    "pct2ResTime" : 30.0,
+    "pct3ResTime" : 30.0,
+    "throughput" : 119.04761904761904,
+    "receivedKBytesPerSec" : 3026.181175595238,
+    "sentKBytesPerSec" : 18.252418154761905
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 5,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 7.6,
+    "medianResTime" : 2.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 30.0,
+    "pct1ResTime" : 30.0,
+    "pct2ResTime" : 30.0,
+    "pct3ResTime" : 30.0,
+    "throughput" : 119.04761904761904,
+    "receivedKBytesPerSec" : 3026.181175595238,
+    "sentKBytesPerSec" : 18.252418154761905
+  }
+}
